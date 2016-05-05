@@ -9,10 +9,10 @@
 * 00004c:000201 PD728xx “OrangeLink”
 * 00004c:050160 PD72873 “Firewarden”
 
-**00053d: Agere (now ~~[LSI](http://www.lsi.com/)~~ [Avago](http://www.avagotech.com/))**
-* 00053d:0533xx [FW533E “TrueFire”](http://www.lsi.com/products/personal-connectivity/pages/ieee-1394-interfaces.aspx)
+**00053d: Agere (now ~~[LSI](http://www.lsi.com/)~~ ~~[Avago](http://www.avagotech.com/)~~ [Broadcom](http://www.broadcom.com/))**
+* 00053d:0533xx FW533E “TrueFire”
 * 00053d:0643xx FW643 “TrueFire”
-* 00053d:0643xx [FW643E “TrueFire”](http://www.lsi.com/products/personal-connectivity/pages/ieee-1394-interfaces.aspx)
+* 00053d:0643xx FW643E “TrueFire”
 * 00053d:0843xx FW843
 
 **000cc2: ControlNet India** (chip design for O2Micro)
@@ -38,10 +38,10 @@
 **004063: [VIA](http://www.via.com.tw/)**
 (see above)
 
-**00601d: Lucent (now ~~[LSI](http://www.lsi.com/)~~ [Avago](http://www.avagotech.com/))**
-* 00601d:0322xx [FW322 “TrueFire”](http://www.lsi.com/products/personal-connectivity/pages/ieee-1394-interfaces.aspx)
-* 00601d:0323xx [FW323 “TrueFire”](http://www.lsi.com/products/personal-connectivity/pages/ieee-1394-interfaces.aspx)
-* 00601d:0802xx [FW802 “TrueFire”](http://www.lsi.com/products/personal-connectivity/pages/ieee-1394-interfaces.aspx)
+**00601d: Lucent (now ~~[LSI](http://www.lsi.com/)~~ ~~[Avago](http://www.avagotech.com/)~~ [Broadcom](http://www.broadcom.com/))**
+* 00601d:0322xx FW322 “TrueFire”
+* 00601d:0323xx FW323 “TrueFire”
+* 00601d:0802xx FW802 “TrueFire”
 
 **006037: Philips (now [NXP](http://www.nxp.com/))**
 * 006037:412801 PDI1394P25
