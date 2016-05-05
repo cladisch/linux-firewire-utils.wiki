@@ -71,6 +71,7 @@
 * 080028:831307 [TSB81BA3E](http://www.ti.com/product/tsb81ba3e)
 * 080028:831307 [XIO2213A “Cheetah Express”](http://www.ti.com/product/xio2213a)
 * 080028:831307 [XIO2213B “Cheetah Express”](http://www.ti.com/product/xio2213b)
+* 080028:833003 [TSB41BA3B](http://www.ti.com/product/tsb41ba3b)
 * 080028:833005 [TSB41BA3D](http://www.ti.com/product/tsb41ba3d)
 
 **10005a: [IBM](http://www.ibm.com/)**
